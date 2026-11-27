@@ -1,0 +1,4 @@
+/.venv/
+/config.toml
+/print-jobs.sqlite3*
+__pycache__/

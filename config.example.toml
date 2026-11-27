@@ -1,0 +1,5 @@
+bot_token = "PASTE_BOTFATHER_TOKEN_HERE"
+
+# Enter the exact queue name reported by Get-Printer on the Windows PC.
+printer_name = "EPSON ET-4750 Series"
+sumatra_path = 'C:\Program Files\SumatraPDF\SumatraPDF.exe'
